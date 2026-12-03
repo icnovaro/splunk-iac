@@ -1,0 +1,21 @@
+# Secrets and env
+.env
+.env.*
+*.tfvars
+*.tfvars.json
+
+# Terraform state and cache
+.terraform/
+*.tfstate
+*.tfstate.*
+
+# Python artifacts
+__pycache__/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Large sample logs (read only on request)
+log_examples/trace_example.json

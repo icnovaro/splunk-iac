@@ -1,0 +1,4 @@
+# Copy to terraform.tfvars (git-ignored). Prefer: $env:TF_VAR_splunk_password = "..."
+splunk_url           = "localhost:8089"
+splunk_username      = "admin"
+insecure_skip_verify = true
